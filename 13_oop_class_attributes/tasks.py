@@ -8,6 +8,10 @@
 # У класса должен быть атрибут класса platform со значением "Stepik".
 # В __init__ сохраните title как атрибут объекта.
 # Создайте два курса и выведите их названия и platform.
+class Course:
+    platform = "Stepik"
+    def __init__(self,title):
+        self.title = title
 
 
 # TODO: решение
