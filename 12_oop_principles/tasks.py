@@ -154,9 +154,7 @@ print(manager2.get_info())
 # SmsNotifier возвращает строку "SMS: <message>".
 # Создайте функцию notify(notifier, message), которая вызывает notifier.send(message).
 # Проверьте функцию с объектами обоих классов.
-class EmailNotifier:
 
-class SmsNotifier:
 
 
 # TODO: решение

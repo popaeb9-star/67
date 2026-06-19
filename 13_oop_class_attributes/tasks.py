@@ -12,7 +12,11 @@ class Course:
     platform = "Stepik"
     def __init__(self,title):
         self.title = title
+course1 = Course("Python для начинающих")
+course2 = Course("Алгоритмы и структуры данных")
 
+print(f"Курс: {course1.title}, Платформа: {Course.platform}")
+print(f"Курс: {course2.title}, Платформа: {Course.platform}")
 
 # TODO: решение
 
@@ -24,6 +28,19 @@ class Course:
 # Добавьте метод get_info(), который возвращает строку:
 # Билет на <event_name>: <price> <currency>
 
+class Ticket:
+    currency = "Руб"
+    def __init__(self,event_name,price):
+        self.event_name = event_name
+        self.price = price
+
+    def get_info(self):
+        return f"Билет на {self.event_name}: {self.price} {self.currency}"
+
+ticket1 = Ticket("Макак", 100)
+
+print(ticket1.get_info())
+        
 
 # TODO: решение
 
@@ -34,6 +51,15 @@ class Course:
 # При создании каждого объекта увеличивайте Visit.total_visits на 1.
 # Создайте несколько посещений и выведите Visit.total_visits.
 
+class Visit:
+    total_visits = 0
+    def __init__(self):
+
+        Visit.total_visits +=1
+
+v1 = Visit()
+v2 = Visit()
+print(Visit.total_visits)
 
 # TODO: решение
 
@@ -44,7 +70,21 @@ class Course:
 # При создании доставки status должен быть STATUS_WAITING.
 # Добавьте метод send(), который меняет status на STATUS_SENT.
 
+# class Delivery:
+#     STATUS_WAITING = "waiting"
+#     STATUS_SENT = "sent"
+#     def __init__(self, status):
+#         self.status = status
+#         self.status = self.STATUS_WAITING
 
+#     def wait(self):
+#         return self.status
+
+#     def send(self):
+#         self.status = self.STATUS_SENT
+#         return self.status
+        
+# delivery1 = Delivery()
 # TODO: решение
 
 
@@ -54,6 +94,20 @@ class Course:
 # У объекта должны быть model и owner.
 # Создайте несколько ноутбуков и покажите, что warranty_months общий для всех.
 
+class Laptop:
+    warranty_months = "12 Месяцев"
+    def __init__(self,model,owner):
+        self.owner = owner
+        self.model = model
+
+    def read(self):
+        return f"Ноутбук: {self.model}, Владелец: {self.owner},Гарантия: {self.warranty_months}"
+
+laptop1 = Laptop("MSI","Макак")
+laptop2 = Laptop("Gigabyte","Какам")
+
+print(laptop1.read())       
+print(laptop2.read())
 
 # TODO: решение
 
